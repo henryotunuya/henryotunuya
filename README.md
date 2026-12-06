@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 # Projects
 
-- [ASP Study Regulations microservice API](https://www.uni-potsdam.de/en/cavas-plus-en/index/team): A microservice REST API for reasoning over university study regulations.
+- [Answer Set Programming (ASP) Study Regulations microservice API](https://www.uni-potsdam.de/en/cavas-plus-en/index/team): A microservice REST API for reasoning over university study regulations.
 
   - Tech stack: <img src="https://skillicons.dev/icons?i=python,fastapi,git&theme=dark" alt="python,fastapi,git" /> [`ASP(clingo)`](https://potassco.org/clingo/), [`Clorm`](https://clorm.readthedocs.io/en/latest/index.html), [`Swagger UI`](https://validator.swagger.io/)
 
@@ -31,12 +31,6 @@ Here are some ideas to get you started:
   - Tech stack: <img src="https://skillicons.dev/icons?i=express,html,css,javascript,mysql,pug,wasm&theme=dark" alt="Express.js, HTML, CSS, JavaScript, MySQL, Pug, Wasm" /> [`clingo-wasm`](https://github.com/domoritz/clingo-wasm)
 
 ----
-
-## Bash scripting projects <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" />
-
-1. [Built a castle with `nano`](https://github.com/henryotunuya/learn-nano-by-building-a-castle)
-2. [Built a boilerplate using `Bash`](https://github.com/henryotunuya/learn-bash-by-building-a-boilerplate)
-3. [Five programs using Bash](https://github.com/henryotunuya/learn-bash-scripting-by-building-five-programs)
 
 ## Projects from freeCodeCamp [`Back-End Development and APIs Certification`](https://www.freecodecamp.org/learn/back-end-development-and-apis-v9/) course <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express" />
 
@@ -60,3 +54,9 @@ Here are some ideas to get you started:
 3. [An Error Message Component](https://www.freecodecamp.org/learn/front-end-development-libraries-v9/workshop-error-message-component/step-1)
 4. [A Reusable Footer](https://www.freecodecamp.org/learn/front-end-development-libraries-v9/lab-reusable-footer/build-a-reusable-footer)
 5. [A Reusable Mega Navbar](https://www.freecodecamp.org/learn/front-end-development-libraries-v9/workshop-reusable-mega-navbar/step-1)
+
+
+## Bash scripting projects <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" />
+1. [Built a castle with `nano`](https://github.com/henryotunuya/learn-nano-by-building-a-castle)
+2. [Built a boilerplate using Bash](https://github.com/henryotunuya/learn-bash-by-building-a-boilerplate)
+3. [Five programs using Bash](https://github.com/henryotunuya/learn-bash-scripting-by-building-five-programs)
