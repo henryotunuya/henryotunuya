@@ -1,5 +1,5 @@
 ## Hi there 👋
-I am Henry - a technological toolsmith (following [F.P. Brooks](https://dl.acm.org/doi/pdf/10.1145/227234.227243)), a Computer Scientist and a follower of Jesus. Having worked on several projects (see below), I am interested in collaborating to build technological systems and tools which support manual processes in the domains such as logistics, regulations, energy and climate, among others.
+I am Henry - a technological _toolsmith_ (following [F.P. Brooks](https://dl.acm.org/doi/pdf/10.1145/227234.227243)) and Computer Scientist. Having worked on several projects (see below), I am interested in collaborating to build technological systems and tools which support manual processes in the domains such as logistics, regulations, energy and climate, among others.
 
 - 💬 Ask me about: Web application development (using my tech stack), Answer Set Programming (ASP)-based app development, Combinatorial problem-solving.
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/otunuyahenryc/)
